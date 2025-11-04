@@ -1,0 +1,39 @@
+{
+ "model_path": "/hpc/dla_patho/premium/mark/slideflow_mil/mil_20x/mil/hospital_nested_orr_tumor_only_epoch_fix/uni2/attention_mil/outer_fold5/00000-attention_mil-orr/",
+ "eval_bags": "/hpc/dla_patho/premium/mark/slideflow_mil/mil_20x/features_only_tumor/uni2",
+ "eval_filters": {
+  "hospital": [
+   "umcu"
+  ]
+ },
+ "mil_params": {
+  "trainer": "fastai",
+  "params": {
+   "lr": 0.0001,
+   "wd": 1e-05,
+   "bag_size": 512,
+   "max_val_bag_size": null,
+   "fit_one_cycle": true,
+   "epochs": 1,
+   "batch_size": 32,
+   "drop_last": true,
+   "save_monitor": "valid_loss",
+   "weighted_loss": true,
+   "model": "attention_mil",
+   "model_kwargs": null,
+   "loss": "cross_entropy",
+   "use_lens": true
+  },
+  "outcomes": [
+   "orr"
+  ],
+  "outcome_labels": {
+   "0": "0.0",
+   "1": "1.0"
+  },
+  "bags": "/hpc/dla_patho/premium/mark/slideflow_mil/mil_20x/features_only_tumor/uni2",
+  "input_shape": 1536,
+  "output_shape": 2,
+  "bags_extractor": null
+ }
+}

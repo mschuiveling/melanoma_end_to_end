@@ -1,0 +1,986 @@
+patient,slide,hospital,orr,Therapy
+PREM_AM_006,PREM_AM_006,amphia,1,anti-pd1
+PREM_AM_020,PREM_AM_020,amphia,1,ipilimumab & nivolumab
+PREM_AM_054,PREM_AM_054,amphia,1,anti-pd1
+PREM_AM_062,PREM_AM_062,amphia,1,ipilimumab & nivolumab
+PREM_AM_072,PREM_AM_072,amphia,0,anti-pd1
+PREM_AM_085,PREM_AM_085,amphia,0,ipilimumab & nivolumab
+PREM_AM_090,PREM_AM_090,amphia,0,anti-pd1
+PREM_AM_113,PREM_AM_113,amphia,1,anti-pd1
+PREM_VU_001,PREM_VU_001,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_003,PREM_VU_003,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_006,PREM_VU_006,amsterdam_umc,0,anti-pd1
+PREM_VU_007,PREM_VU_007,amsterdam_umc,1,anti-pd1
+PREM_VU_008,PREM_VU_008,amsterdam_umc,1,anti-pd1
+PREM_VU_009,PREM_VU_009,amsterdam_umc,1,anti-pd1
+PREM_VU_010,PREM_VU_010,amsterdam_umc,1,anti-pd1
+PREM_VU_011,PREM_VU_011,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_013,PREM_VU_013,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_014,PREM_VU_014,amsterdam_umc,1,anti-pd1
+PREM_VU_016,PREM_VU_016,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_017,PREM_VU_017,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_020,PREM_VU_020,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_021,PREM_VU_021,amsterdam_umc,0,anti-pd1
+PREM_VU_023,PREM_VU_023,amsterdam_umc,1,anti-pd1
+PREM_VU_024,PREM_VU_024,amsterdam_umc,0,anti-pd1
+PREM_VU_025,PREM_VU_025,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_026,PREM_VU_026,amsterdam_umc,1,anti-pd1
+PREM_VU_028,PREM_VU_028,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_029,PREM_VU_029,amsterdam_umc,1,anti-pd1
+PREM_VU_036,PREM_VU_036,amsterdam_umc,0,anti-pd1
+PREM_VU_037,PREM_VU_037,amsterdam_umc,1,anti-pd1
+PREM_VU_039,PREM_VU_039,amsterdam_umc,0,anti-pd1
+PREM_VU_040,PREM_VU_040,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_041,PREM_VU_041,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_042,PREM_VU_042,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_043,PREM_VU_043,amsterdam_umc,0,anti-pd1
+PREM_VU_044,PREM_VU_044,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_045,PREM_VU_045,amsterdam_umc,0,anti-pd1
+PREM_VU_046,PREM_VU_046,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_047,PREM_VU_047,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_048,PREM_VU_048,amsterdam_umc,1,anti-pd1
+PREM_VU_050,PREM_VU_050,amsterdam_umc,1,anti-pd1
+PREM_VU_051,PREM_VU_051,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_052,PREM_VU_052,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_055,PREM_VU_055,amsterdam_umc,1,anti-pd1
+PREM_VU_058,PREM_VU_058,amsterdam_umc,0,anti-pd1
+PREM_VU_059,PREM_VU_059,amsterdam_umc,0,anti-pd1
+PREM_VU_060,PREM_VU_060,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_061,PREM_VU_061,amsterdam_umc,1,anti-pd1
+PREM_VU_062,PREM_VU_062,amsterdam_umc,1,anti-pd1
+PREM_VU_065,PREM_VU_065,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_067,PREM_VU_067,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_068,PREM_VU_068,amsterdam_umc,1,anti-pd1
+PREM_VU_070,PREM_VU_070,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_071,PREM_VU_071,amsterdam_umc,1,anti-pd1
+PREM_VU_073,PREM_VU_073,amsterdam_umc,1,anti-pd1
+PREM_VU_074,PREM_VU_074,amsterdam_umc,0,anti-pd1
+PREM_VU_075,PREM_VU_075,amsterdam_umc,1,anti-pd1
+PREM_VU_076,PREM_VU_076,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_077,PREM_VU_077,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_078,PREM_VU_078,amsterdam_umc,0,anti-pd1
+PREM_VU_080,PREM_VU_080,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_081,PREM_VU_081,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_082,PREM_VU_082,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_083,PREM_VU_083,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_084,PREM_VU_084,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_085,PREM_VU_085,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_086,PREM_VU_086,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_087,PREM_VU_087,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_088,PREM_VU_088,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_090,PREM_VU_090,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_091,PREM_VU_091,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_092,PREM_VU_092,amsterdam_umc,0,anti-pd1
+PREM_VU_093,PREM_VU_093,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_095,PREM_VU_095,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_096,PREM_VU_096,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_097,PREM_VU_097,amsterdam_umc,1,anti-pd1
+PREM_VU_098,PREM_VU_098,amsterdam_umc,1,anti-pd1
+PREM_VU_099,PREM_VU_099,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_100,PREM_VU_100,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_101,PREM_VU_101,amsterdam_umc,0,anti-pd1
+PREM_VU_104,PREM_VU_104,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_108,PREM_VU_108,amsterdam_umc,1,anti-pd1
+PREM_VU_109,PREM_VU_109,amsterdam_umc,1,anti-pd1
+PREM_VU_110,PREM_VU_110,amsterdam_umc,1,anti-pd1
+PREM_VU_111,PREM_VU_111,amsterdam_umc,0,anti-pd1
+PREM_VU_112,PREM_VU_112,amsterdam_umc,1,anti-pd1
+PREM_VU_115,PREM_VU_115,amsterdam_umc,0,anti-pd1
+PREM_VU_117,PREM_VU_117,amsterdam_umc,1,anti-pd1
+PREM_VU_119,PREM_VU_119,amsterdam_umc,1,anti-pd1
+PREM_VU_121,PREM_VU_121,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_122,PREM_VU_122,amsterdam_umc,0,anti-pd1
+PREM_VU_123,PREM_VU_123,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_124,PREM_VU_124,amsterdam_umc,1,anti-pd1
+PREM_VU_125,PREM_VU_125,amsterdam_umc,1,anti-pd1
+PREM_VU_126,PREM_VU_126,amsterdam_umc,0,anti-pd1
+PREM_VU_128,PREM_VU_128,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_129,PREM_VU_129,amsterdam_umc,0,anti-pd1
+PREM_VU_130,PREM_VU_130,amsterdam_umc,0,anti-pd1
+PREM_VU_132,PREM_VU_132,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_133,PREM_VU_133,amsterdam_umc,1,anti-pd1
+PREM_VU_134,PREM_VU_134,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_135,PREM_VU_135,amsterdam_umc,0,anti-pd1
+PREM_VU_136,PREM_VU_136,amsterdam_umc,0,anti-pd1
+PREM_VU_138,PREM_VU_138,amsterdam_umc,1,anti-pd1
+PREM_VU_141,PREM_VU_141,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_143,PREM_VU_143,amsterdam_umc,1,anti-pd1
+PREM_VU_144,PREM_VU_144,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_147,PREM_VU_147,amsterdam_umc,0,anti-pd1
+PREM_VU_148,PREM_VU_148,amsterdam_umc,1,anti-pd1
+PREM_VU_150,PREM_VU_150,amsterdam_umc,1,anti-pd1
+PREM_VU_151,PREM_VU_151,amsterdam_umc,0,anti-pd1
+PREM_VU_152,PREM_VU_152,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_VU_153,PREM_VU_153,amsterdam_umc,1,anti-pd1
+PREM_VU_154,PREM_VU_154,amsterdam_umc,0,anti-pd1
+PREM_VU_155,PREM_VU_155,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_157,PREM_VU_157,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_158,PREM_VU_158,amsterdam_umc,0,anti-pd1
+PREM_VU_159,PREM_VU_159,amsterdam_umc,0,anti-pd1
+PREM_VU_160,PREM_VU_160,amsterdam_umc,1,anti-pd1
+PREM_VU_161,PREM_VU_161,amsterdam_umc,1,anti-pd1
+PREM_VU_163,PREM_VU_163,amsterdam_umc,1,anti-pd1
+PREM_VU_164,PREM_VU_164,amsterdam_umc,1,anti-pd1
+PREM_VU_166,PREM_VU_166,amsterdam_umc,0,anti-pd1
+PREM_VU_167,PREM_VU_167,amsterdam_umc,1,anti-pd1
+PREM_VU_169,PREM_VU_169,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_173,PREM_VU_173,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_174,PREM_VU_174,amsterdam_umc,1,anti-pd1
+PREM_VU_175,PREM_VU_175,amsterdam_umc,1,anti-pd1
+PREM_VU_177,PREM_VU_177,amsterdam_umc,1,ipilimumab & nivolumab
+PREM_VU_179,PREM_VU_179,amsterdam_umc,0,anti-pd1
+PREM_VU_181,PREM_VU_181,amsterdam_umc,0,anti-pd1
+PREM_VU_182,PREM_VU_182,amsterdam_umc,1,anti-pd1
+PREM_VU_183,PREM_VU_183,amsterdam_umc,0,anti-pd1
+PREM_VU_184,PREM_VU_184,amsterdam_umc,0,anti-pd1
+PREM_VU_185,PREM_VU_185,amsterdam_umc,0,anti-pd1
+PREM_VU_186,PREM_VU_186,amsterdam_umc,1,anti-pd1
+PREM_VU_191,PREM_VU_191,amsterdam_umc,0,ipilimumab & nivolumab
+PREM_AVL_001,PREM_AVL_001,avl,0,anti-pd1
+PREM_AVL_002,PREM_AVL_002,avl,0,anti-pd1
+PREM_AVL_004,PREM_AVL_004,avl,0,anti-pd1
+PREM_AVL_005,PREM_AVL_005,avl,0,anti-pd1
+PREM_AVL_007,PREM_AVL_007,avl,1,anti-pd1
+PREM_AVL_008,PREM_AVL_008,avl,1,ipilimumab & nivolumab
+PREM_AVL_009,PREM_AVL_009,avl,1,ipilimumab & nivolumab
+PREM_AVL_012,PREM_AVL_012,avl,1,anti-pd1
+PREM_AVL_013,PREM_AVL_013,avl,1,anti-pd1
+PREM_AVL_014,PREM_AVL_014,avl,1,ipilimumab & nivolumab
+PREM_AVL_015,PREM_AVL_015,avl,1,ipilimumab & nivolumab
+PREM_AVL_017,PREM_AVL_017,avl,1,ipilimumab & nivolumab
+PREM_AVL_023,PREM_AVL_023,avl,0,anti-pd1
+PREM_AVL_026,PREM_AVL_026,avl,0,anti-pd1
+PREM_AVL_027,PREM_AVL_027,avl,1,anti-pd1
+PREM_AVL_029,PREM_AVL_029,avl,1,ipilimumab & nivolumab
+PREM_AVL_031,PREM_AVL_031,avl,1,ipilimumab & nivolumab
+PREM_AVL_033,PREM_AVL_033,avl,1,ipilimumab & nivolumab
+PREM_AVL_034,PREM_AVL_034,avl,1,anti-pd1
+PREM_AVL_039,PREM_AVL_039,avl,1,ipilimumab & nivolumab
+PREM_AVL_041,PREM_AVL_041,avl,1,anti-pd1
+PREM_AVL_042,PREM_AVL_042,avl,1,anti-pd1
+PREM_AVL_043,PREM_AVL_043,avl,1,anti-pd1
+PREM_AVL_046,PREM_AVL_046,avl,0,ipilimumab & nivolumab
+PREM_AVL_049,PREM_AVL_049,avl,1,anti-pd1
+PREM_AVL_050,PREM_AVL_050,avl,1,anti-pd1
+PREM_AVL_055,PREM_AVL_055,avl,0,anti-pd1
+PREM_AVL_056,PREM_AVL_056,avl,1,anti-pd1
+PREM_AVL_057,PREM_AVL_057,avl,0,anti-pd1
+PREM_AVL_058,PREM_AVL_058,avl,1,anti-pd1
+PREM_AVL_060,PREM_AVL_060,avl,0,anti-pd1
+PREM_AVL_061,PREM_AVL_061,avl,1,anti-pd1
+PREM_AVL_063,PREM_AVL_063,avl,1,ipilimumab & nivolumab
+PREM_AVL_064,PREM_AVL_064,avl,0,ipilimumab & nivolumab
+PREM_AVL_068,PREM_AVL_068,avl,0,anti-pd1
+PREM_AVL_069,PREM_AVL_069,avl,0,anti-pd1
+PREM_AVL_070,PREM_AVL_070,avl,1,anti-pd1
+PREM_AVL_071,PREM_AVL_071,avl,0,ipilimumab & nivolumab
+PREM_AVL_072,PREM_AVL_072,avl,1,anti-pd1
+PREM_AVL_073,PREM_AVL_073,avl,1,ipilimumab & nivolumab
+PREM_AVL_074,PREM_AVL_074,avl,0,anti-pd1
+PREM_AVL_076,PREM_AVL_076,avl,1,anti-pd1
+PREM_AVL_077,PREM_AVL_077,avl,1,ipilimumab & nivolumab
+PREM_AVL_078,PREM_AVL_078,avl,0,anti-pd1
+PREM_AVL_079,PREM_AVL_079,avl,1,anti-pd1
+PREM_AVL_080,PREM_AVL_080,avl,0,anti-pd1
+PREM_AVL_081,PREM_AVL_081,avl,1,anti-pd1
+PREM_AVL_084,PREM_AVL_084,avl,0,anti-pd1
+PREM_AVL_085,PREM_AVL_085,avl,0,anti-pd1
+PREM_AVL_087,PREM_AVL_087,avl,0,ipilimumab & nivolumab
+PREM_AVL_088,PREM_AVL_088,avl,1,ipilimumab & nivolumab
+PREM_AVL_089,PREM_AVL_089,avl,1,ipilimumab & nivolumab
+PREM_AVL_091,PREM_AVL_091,avl,0,anti-pd1
+PREM_AVL_092,PREM_AVL_092,avl,0,anti-pd1
+PREM_AVL_093,PREM_AVL_093,avl,1,ipilimumab & nivolumab
+PREM_AVL_094,PREM_AVL_094,avl,1,anti-pd1
+PREM_AVL_096,PREM_AVL_096,avl,0,anti-pd1
+PREM_AVL_098,PREM_AVL_098,avl,0,anti-pd1
+PREM_AVL_100,PREM_AVL_100,avl,1,anti-pd1
+PREM_AVL_101,PREM_AVL_101,avl,0,ipilimumab & nivolumab
+PREM_AVL_102,PREM_AVL_102,avl,1,ipilimumab & nivolumab
+PREM_AVL_103,PREM_AVL_103,avl,1,anti-pd1
+PREM_AVL_104,PREM_AVL_104,avl,1,anti-pd1
+PREM_AVL_106,PREM_AVL_106,avl,1,anti-pd1
+PREM_AVL_110,PREM_AVL_110,avl,1,ipilimumab & nivolumab
+PREM_AVL_111,PREM_AVL_111,avl,1,ipilimumab & nivolumab
+PREM_AVL_113,PREM_AVL_113,avl,1,anti-pd1
+PREM_AVL_114,PREM_AVL_114,avl,1,anti-pd1
+PREM_AVL_115,PREM_AVL_115,avl,1,ipilimumab & nivolumab
+PREM_AVL_117,PREM_AVL_117,avl,1,ipilimumab & nivolumab
+PREM_AVL_119,PREM_AVL_119,avl,0,anti-pd1
+PREM_AVL_121,PREM_AVL_121,avl,1,anti-pd1
+PREM_AVL_125,PREM_AVL_125,avl,0,anti-pd1
+PREM_AVL_126,PREM_AVL_126,avl,1,ipilimumab & nivolumab
+PREM_AVL_128,PREM_AVL_128,avl,0,anti-pd1
+PREM_AVL_132,PREM_AVL_132,avl,0,ipilimumab & nivolumab
+PREM_AVL_133,PREM_AVL_133,avl,0,anti-pd1
+PREM_AVL_134,PREM_AVL_134,avl,1,ipilimumab & nivolumab
+PREM_AVL_135,PREM_AVL_135,avl,0,anti-pd1
+PREM_AVL_136,PREM_AVL_136,avl,1,anti-pd1
+PREM_AVL_139,PREM_AVL_139,avl,0,ipilimumab & nivolumab
+PREM_AVL_140,PREM_AVL_140,avl,0,anti-pd1
+PREM_AVL_144,PREM_AVL_144,avl,0,anti-pd1
+PREM_AVL_145,PREM_AVL_145,avl,1,ipilimumab & nivolumab
+PREM_AVL_146,PREM_AVL_146,avl,1,anti-pd1
+PREM_AVL_148,PREM_AVL_148,avl,1,anti-pd1
+PREM_AVL_150,PREM_AVL_150,avl,0,anti-pd1
+PREM_AVL_151,PREM_AVL_151,avl,0,anti-pd1
+PREM_AVL_152,PREM_AVL_152,avl,0,anti-pd1
+PREM_AVL_153,PREM_AVL_153,avl,0,anti-pd1
+PREM_AVL_157,PREM_AVL_157,avl,1,anti-pd1
+PREM_AVL_158,PREM_AVL_158,avl,0,ipilimumab & nivolumab
+PREM_AVL_159,PREM_AVL_159,avl,1,anti-pd1
+PREM_AVL_161,PREM_AVL_161,avl,1,anti-pd1
+PREM_AVL_162,PREM_AVL_162,avl,1,ipilimumab & nivolumab
+PREM_AVL_163,PREM_AVL_163,avl,1,anti-pd1
+PREM_AVL_164,PREM_AVL_164,avl,0,anti-pd1
+PREM_AVL_166,PREM_AVL_166,avl,1,ipilimumab & nivolumab
+PREM_AVL_169,PREM_AVL_169,avl,1,anti-pd1
+PREM_AVL_170,PREM_AVL_170,avl,0,anti-pd1
+PREM_AVL_172,PREM_AVL_172,avl,0,anti-pd1
+PREM_AVL_173,PREM_AVL_173,avl,0,anti-pd1
+PREM_AVL_175,PREM_AVL_175,avl,0,anti-pd1
+PREM_AVL_176,PREM_AVL_176,avl,1,ipilimumab & nivolumab
+PREM_AVL_178,PREM_AVL_178,avl,1,anti-pd1
+PREM_AVL_179,PREM_AVL_179,avl,0,ipilimumab & nivolumab
+PREM_AVL_181,PREM_AVL_181,avl,1,anti-pd1
+PREM_AVL_182,PREM_AVL_182,avl,0,anti-pd1
+PREM_AVL_185,PREM_AVL_185,avl,1,anti-pd1
+PREM_AVL_186,PREM_AVL_186,avl,0,anti-pd1
+PREM_AVL_187,PREM_AVL_187,avl,1,anti-pd1
+PREM_AVL_189,PREM_AVL_189,avl,0,ipilimumab & nivolumab
+PREM_AVL_192,PREM_AVL_192,avl,1,anti-pd1
+PREM_AVL_194,PREM_AVL_194,avl,1,anti-pd1
+PREM_AVL_195,PREM_AVL_195,avl,1,anti-pd1
+PREM_AVL_197,PREM_AVL_197,avl,1,ipilimumab & nivolumab
+PREM_AVL_199,PREM_AVL_199,avl,0,anti-pd1
+PREM_AVL_200,PREM_AVL_200,avl,1,anti-pd1
+PREM_AVL_203,PREM_AVL_203,avl,1,anti-pd1
+PREM_AVL_209,PREM_AVL_209,avl,1,anti-pd1
+PREM_AVL_211,PREM_AVL_211,avl,0,ipilimumab & nivolumab
+PREM_AVL_213,PREM_AVL_213,avl,0,anti-pd1
+PREM_AVL_215,PREM_AVL_215,avl,0,anti-pd1
+PREM_AVL_217,PREM_AVL_217,avl,1,anti-pd1
+PREM_AVL_218,PREM_AVL_218,avl,1,anti-pd1
+PREM_AVL_219,PREM_AVL_219,avl,0,ipilimumab & nivolumab
+PREM_AVL_220,PREM_AVL_220,avl,1,ipilimumab & nivolumab
+PREM_AVL_221,PREM_AVL_221,avl,1,ipilimumab & nivolumab
+PREM_AVL_222,PREM_AVL_222,avl,0,anti-pd1
+PREM_AVL_223,PREM_AVL_223,avl,1,anti-pd1
+PREM_AVL_225,PREM_AVL_225,avl,1,anti-pd1
+PREM_AVL_228,PREM_AVL_228,avl,1,anti-pd1
+PREM_AVL_229,PREM_AVL_229,avl,1,anti-pd1
+PREM_AVL_230,PREM_AVL_230,avl,1,anti-pd1
+PREM_AVL_231,PREM_AVL_231,avl,1,anti-pd1
+PREM_AVL_232,PREM_AVL_232,avl,1,anti-pd1
+PREM_AVL_233,PREM_AVL_233,avl,1,ipilimumab & nivolumab
+PREM_AVL_234,PREM_AVL_234,avl,1,anti-pd1
+PREM_AVL_235,PREM_AVL_235,avl,1,anti-pd1
+PREM_AVL_236,PREM_AVL_236,avl,1,anti-pd1
+PREM_AVL_241,PREM_AVL_241,avl,0,anti-pd1
+PREM_AVL_242,PREM_AVL_242,avl,0,anti-pd1
+PREM_AVL_243,PREM_AVL_243,avl,1,anti-pd1
+PREM_AVL_244,PREM_AVL_244,avl,1,ipilimumab & nivolumab
+PREM_AVL_245,PREM_AVL_245,avl,1,anti-pd1
+PREM_AVL_247,PREM_AVL_247,avl,1,anti-pd1
+PREM_AVL_249,PREM_AVL_249,avl,0,anti-pd1
+PREM_AVL_250,PREM_AVL_250,avl,1,ipilimumab & nivolumab
+PREM_AVL_252,PREM_AVL_252,avl,1,anti-pd1
+PREM_AVL_253,PREM_AVL_253,avl,0,ipilimumab & nivolumab
+PREM_AVL_256,PREM_AVL_256,avl,1,anti-pd1
+PREM_AVL_260,PREM_AVL_260,avl,0,anti-pd1
+PREM_AVL_263,PREM_AVL_263,avl,1,ipilimumab & nivolumab
+PREM_AVL_265,PREM_AVL_265,avl,1,anti-pd1
+PREM_AVL_266,PREM_AVL_266,avl,1,anti-pd1
+PREM_AVL_268,PREM_AVL_268,avl,1,anti-pd1
+PREM_AVL_270,PREM_AVL_270,avl,1,anti-pd1
+PREM_AVL_271,PREM_AVL_271,avl,0,anti-pd1
+PREM_AVL_273,PREM_AVL_273,avl,1,anti-pd1
+PREM_AVL_277,PREM_AVL_277,avl,0,anti-pd1
+PREM_AVL_280,PREM_AVL_280,avl,1,anti-pd1
+PREM_AVL_281,PREM_AVL_281,avl,1,anti-pd1
+PREM_AVL_282,PREM_AVL_282,avl,1,anti-pd1
+PREM_AVL_283,PREM_AVL_283,avl,1,anti-pd1
+PREM_AVL_286,PREM_AVL_286,avl,1,anti-pd1
+PREM_AVL_289,PREM_AVL_289,avl,0,anti-pd1
+PREM_AVL_292,PREM_AVL_292,avl,1,anti-pd1
+PREM_AVL_293,PREM_AVL_293,avl,1,anti-pd1
+PREM_AVL_294,PREM_AVL_294,avl,0,ipilimumab & nivolumab
+PREM_AVL_295,PREM_AVL_295,avl,1,anti-pd1
+PREM_AVL_296,PREM_AVL_296,avl,1,anti-pd1
+PREM_AVL_297,PREM_AVL_297,avl,0,ipilimumab & nivolumab
+PREM_AVL_298,PREM_AVL_298,avl,1,anti-pd1
+PREM_AVL_300,PREM_AVL_300,avl,1,ipilimumab & nivolumab
+PREM_AVL_301,PREM_AVL_301,avl,1,anti-pd1
+PREM_AVL_303,PREM_AVL_303,avl,1,anti-pd1
+PREM_AVL_306,PREM_AVL_306,avl,0,ipilimumab & nivolumab
+PREM_AVL_307,PREM_AVL_307,avl,0,anti-pd1
+PREM_AVL_308,PREM_AVL_308,avl,0,anti-pd1
+PREM_AVL_309,PREM_AVL_309,avl,0,ipilimumab & nivolumab
+PREM_AVL_310,PREM_AVL_310,avl,1,anti-pd1
+PREM_AVL_312,PREM_AVL_312,avl,1,ipilimumab & nivolumab
+PREM_AVL_314,PREM_AVL_314,avl,1,ipilimumab & nivolumab
+PREM_AVL_315,PREM_AVL_315,avl,0,anti-pd1
+PREM_AVL_316,PREM_AVL_316,avl,0,anti-pd1
+PREM_AVL_317,PREM_AVL_317,avl,0,ipilimumab & nivolumab
+PREM_AVL_318,PREM_AVL_318,avl,0,ipilimumab & nivolumab
+PREM_AVL_320,PREM_AVL_320,avl,1,anti-pd1
+PREM_AVL_322,PREM_AVL_322,avl,1,anti-pd1
+PREM_AVL_325,PREM_AVL_325,avl,1,anti-pd1
+PREM_AVL_326,PREM_AVL_326,avl,0,anti-pd1
+PREM_AVL_330,PREM_AVL_330,avl,1,anti-pd1
+PREM_AVL_331,PREM_AVL_331,avl,0,anti-pd1
+PREM_AVL_332,PREM_AVL_332,avl,1,ipilimumab & nivolumab
+PREM_AVL_333,PREM_AVL_333,avl,1,anti-pd1
+PREM_AVL_335,PREM_AVL_335,avl,0,anti-pd1
+PREM_AVL_337,PREM_AVL_337,avl,1,ipilimumab & nivolumab
+PREM_AVL_339,PREM_AVL_339,avl,1,anti-pd1
+PREM_AVL_340,PREM_AVL_340,avl,0,anti-pd1
+PREM_AVL_342,PREM_AVL_342,avl,0,anti-pd1
+PREM_AVL_343,PREM_AVL_343,avl,1,ipilimumab & nivolumab
+PREM_AVL_345,PREM_AVL_345,avl,1,anti-pd1
+PREM_AVL_346,PREM_AVL_346,avl,1,ipilimumab & nivolumab
+PREM_AVL_348,PREM_AVL_348,avl,0,ipilimumab & nivolumab
+PREM_AVL_352,PREM_AVL_352,avl,1,anti-pd1
+PREM_AVL_354,PREM_AVL_354,avl,1,anti-pd1
+PREM_AVL_355,PREM_AVL_355,avl,1,anti-pd1
+PREM_AVL_358,PREM_AVL_358,avl,1,anti-pd1
+PREM_AVL_359,PREM_AVL_359,avl,0,anti-pd1
+PREM_AVL_360,PREM_AVL_360,avl,1,anti-pd1
+PREM_AVL_361,PREM_AVL_361,avl,0,ipilimumab & nivolumab
+PREM_AVL_362,PREM_AVL_362,avl,1,anti-pd1
+PREM_AVL_363,PREM_AVL_363,avl,0,anti-pd1
+PREM_AVL_364,PREM_AVL_364,avl,1,ipilimumab & nivolumab
+PREM_AVL_367,PREM_AVL_367,avl,1,anti-pd1
+PREM_AVL_368,PREM_AVL_368,avl,0,anti-pd1
+PREM_AVL_369,PREM_AVL_369,avl,1,ipilimumab & nivolumab
+PREM_AVL_371,PREM_AVL_371,avl,1,anti-pd1
+PREM_AVL_374,PREM_AVL_374,avl,0,ipilimumab & nivolumab
+PREM_AVL_378,PREM_AVL_378,avl,1,anti-pd1
+PREM_AVL_379,PREM_AVL_379,avl,0,anti-pd1
+PREM_AVL_380,PREM_AVL_380,avl,0,anti-pd1
+PREM_AVL_384,PREM_AVL_384,avl,1,anti-pd1
+PREM_AVL_385,PREM_AVL_385,avl,1,anti-pd1
+PREM_AVL_387,PREM_AVL_387,avl,0,anti-pd1
+PREM_AVL_388,PREM_AVL_388,avl,0,ipilimumab & nivolumab
+PREM_AVL_390,PREM_AVL_390,avl,1,anti-pd1
+PREM_AVL_393,PREM_AVL_393,avl,1,anti-pd1
+PREM_AVL_397,PREM_AVL_397,avl,0,ipilimumab & nivolumab
+PREM_AVL_401,PREM_AVL_401,avl,0,anti-pd1
+PREM_AVL_402,PREM_AVL_402,avl,0,anti-pd1
+PREM_AVL_403,PREM_AVL_403,avl,1,anti-pd1
+PREM_AVL_404,PREM_AVL_404,avl,0,ipilimumab & nivolumab
+PREM_AVL_407,PREM_AVL_407,avl,0,ipilimumab & nivolumab
+PREM_AVL_408,PREM_AVL_408,avl,1,anti-pd1
+PREM_AVL_410,PREM_AVL_410,avl,0,anti-pd1
+PREM_AVL_411,PREM_AVL_411,avl,0,ipilimumab & nivolumab
+PREM_AVL_412,PREM_AVL_412,avl,1,ipilimumab & nivolumab
+PREM_AVL_413,PREM_AVL_413,avl,0,anti-pd1
+PREM_AVL_415,PREM_AVL_415,avl,1,anti-pd1
+PREM_AVL_419,PREM_AVL_419,avl,1,anti-pd1
+PREM_AVL_421,PREM_AVL_421,avl,1,ipilimumab & nivolumab
+PREM_AVL_425,PREM_AVL_425,avl,0,ipilimumab & nivolumab
+PREM_AVL_426,PREM_AVL_426,avl,0,ipilimumab & nivolumab
+PREM_AVL_430,PREM_AVL_430,avl,1,anti-pd1
+PREM_AVL_431,PREM_AVL_431,avl,1,ipilimumab & nivolumab
+PREM_AVL_433,PREM_AVL_433,avl,0,anti-pd1
+PREM_AVL_437,PREM_AVL_437,avl,1,anti-pd1
+PREM_AVL_438,PREM_AVL_438,avl,1,ipilimumab & nivolumab
+PREM_AVL_440,PREM_AVL_440,avl,1,anti-pd1
+PREM_AVL_441,PREM_AVL_441,avl,0,ipilimumab & nivolumab
+PREM_AVL_442,PREM_AVL_442,avl,1,anti-pd1
+PREM_AVL_443,PREM_AVL_443,avl,1,anti-pd1
+PREM_AVL_444,PREM_AVL_444,avl,1,anti-pd1
+PREM_AVL_445,PREM_AVL_445,avl,1,ipilimumab & nivolumab
+PREM_AVL_446,PREM_AVL_446,avl,0,anti-pd1
+PREM_AVL_448,PREM_AVL_448,avl,1,anti-pd1
+PREM_AVL_449,PREM_AVL_449,avl,1,ipilimumab & nivolumab
+PREM_AVL_450,PREM_AVL_450,avl,0,ipilimumab & nivolumab
+PREM_AVL_454,PREM_AVL_454,avl,1,ipilimumab & nivolumab
+PREM_AVL_456,PREM_AVL_456,avl,1,anti-pd1
+PREM_AVL_457,PREM_AVL_457,avl,1,ipilimumab & nivolumab
+PREM_AVL_458,PREM_AVL_458,avl,1,ipilimumab & nivolumab
+PREM_AVL_459,PREM_AVL_459,avl,1,ipilimumab & nivolumab
+PREM_AVL_460,PREM_AVL_460,avl,1,ipilimumab & nivolumab
+PREM_AVL_463,PREM_AVL_463,avl,1,anti-pd1
+PREM_AVL_464,PREM_AVL_464,avl,0,ipilimumab & nivolumab
+PREM_AVL_465,PREM_AVL_465,avl,1,anti-pd1
+PREM_AVL_466,PREM_AVL_466,avl,0,ipilimumab & nivolumab
+PREM_AVL_467,PREM_AVL_467,avl,0,anti-pd1
+PREM_AVL_469,PREM_AVL_469,avl,1,ipilimumab & nivolumab
+PREM_AVL_473,PREM_AVL_473,avl,1,ipilimumab & nivolumab
+PREM_AVL_474,PREM_AVL_474,avl,1,anti-pd1
+PREM_AVL_476,PREM_AVL_476,avl,1,ipilimumab & nivolumab
+PREM_AVL_478,PREM_AVL_478,avl,1,anti-pd1
+PREM_AVL_480,PREM_AVL_480,avl,0,anti-pd1
+PREM_AVL_481,PREM_AVL_481,avl,0,anti-pd1
+PREM_AVL_483,PREM_AVL_483,avl,0,ipilimumab & nivolumab
+PREM_AVL_485,PREM_AVL_485,avl,0,anti-pd1
+PREM_AVL_486,PREM_AVL_486,avl,0,anti-pd1
+PREM_AVL_489,PREM_AVL_489,avl,1,anti-pd1
+PREM_AVL_490,PREM_AVL_490,avl,0,anti-pd1
+PREM_AVL_491,PREM_AVL_491,avl,1,ipilimumab & nivolumab
+PREM_AVL_492,PREM_AVL_492,avl,0,ipilimumab & nivolumab
+PREM_AVL_493,PREM_AVL_493,avl,1,ipilimumab & nivolumab
+PREM_AVL_494,PREM_AVL_494,avl,0,anti-pd1
+PREM_AVL_497,PREM_AVL_497,avl,1,anti-pd1
+PREM_AVL_498,PREM_AVL_498,avl,1,anti-pd1
+PREM_AVL_499,PREM_AVL_499,avl,0,ipilimumab & nivolumab
+PREM_AVL_500,PREM_AVL_500,avl,1,anti-pd1
+PREM_AVL_504,PREM_AVL_504,avl,0,ipilimumab & nivolumab
+PREM_AVL_505,PREM_AVL_505,avl,1,ipilimumab & nivolumab
+PREM_AVL_507,PREM_AVL_507,avl,1,ipilimumab & nivolumab
+PREM_AVL_508,PREM_AVL_508,avl,0,ipilimumab & nivolumab
+PREM_AVL_509,PREM_AVL_509,avl,1,ipilimumab & nivolumab
+PREM_AVL_510,PREM_AVL_510,avl,0,anti-pd1
+PREM_AVL_511,PREM_AVL_511,avl,1,anti-pd1
+PREM_AVL_512,PREM_AVL_512,avl,1,ipilimumab & nivolumab
+PREM_AVL_513,PREM_AVL_513,avl,1,ipilimumab & nivolumab
+PREM_AVL_514,PREM_AVL_514,avl,1,ipilimumab & nivolumab
+PREM_AVL_515,PREM_AVL_515,avl,0,ipilimumab & nivolumab
+PREM_AVL_517,PREM_AVL_517,avl,1,ipilimumab & nivolumab
+PREM_AVL_518,PREM_AVL_518,avl,1,anti-pd1
+PREM_AVL_519,PREM_AVL_519,avl,1,anti-pd1
+PREM_AVL_523,PREM_AVL_523,avl,1,ipilimumab & nivolumab
+PREM_AVL_525,PREM_AVL_525,avl,1,ipilimumab & nivolumab
+PREM_AVL_527,PREM_AVL_527,avl,1,anti-pd1
+PREM_AVL_528,PREM_AVL_528,avl,1,ipilimumab & nivolumab
+PREM_AVL_529,PREM_AVL_529,avl,0,ipilimumab & nivolumab
+PREM_AVL_530,PREM_AVL_530,avl,1,ipilimumab & nivolumab
+PREM_AVL_531,PREM_AVL_531,avl,1,anti-pd1
+PREM_AVL_532,PREM_AVL_532,avl,1,anti-pd1
+PREM_AVL_535,PREM_AVL_535,avl,1,ipilimumab & nivolumab
+PREM_AVL_538,PREM_AVL_538,avl,1,ipilimumab & nivolumab
+PREM_AVL_539,PREM_AVL_539,avl,1,anti-pd1
+PREM_AVL_541,PREM_AVL_541,avl,0,ipilimumab & nivolumab
+PREM_AVL_542,PREM_AVL_542,avl,1,anti-pd1
+PREM_AVL_544,PREM_AVL_544,avl,1,anti-pd1
+PREM_AVL_545,PREM_AVL_545,avl,1,ipilimumab & nivolumab
+PREM_AVL_546,PREM_AVL_546,avl,1,ipilimumab & nivolumab
+PREM_AVL_548,PREM_AVL_548,avl,1,ipilimumab & nivolumab
+PREM_AVL_549,PREM_AVL_549,avl,1,ipilimumab & nivolumab
+PREM_AVL_551,PREM_AVL_551,avl,0,ipilimumab & nivolumab
+PREM_AVL_554,PREM_AVL_554,avl,1,ipilimumab & nivolumab
+PREM_AVL_555,PREM_AVL_555,avl,0,ipilimumab & nivolumab
+PREM_AVL_558,PREM_AVL_558,avl,1,anti-pd1
+PREM_AVL_559,PREM_AVL_559,avl,0,ipilimumab & nivolumab
+PREM_AVL_561,PREM_AVL_561,avl,1,anti-pd1
+PREM_AVL_562,PREM_AVL_562,avl,0,anti-pd1
+PREM_AVL_564,PREM_AVL_564,avl,1,anti-pd1
+PREM_AVL_565,PREM_AVL_565,avl,1,anti-pd1
+PREM_AVL_566,PREM_AVL_566,avl,1,anti-pd1
+PREM_AVL_571,PREM_AVL_571,avl,0,anti-pd1
+PREM_AVL_578,PREM_AVL_578,avl,0,ipilimumab & nivolumab
+PREM_AVL_581,PREM_AVL_581,avl,1,ipilimumab & nivolumab
+PREM_AVL_583,PREM_AVL_583,avl,0,ipilimumab & nivolumab
+PREM_AVL_584,PREM_AVL_584,avl,1,ipilimumab & nivolumab
+PREM_AVL_586,PREM_AVL_586,avl,1,ipilimumab & nivolumab
+PREM_AVL_588,PREM_AVL_588,avl,1,ipilimumab & nivolumab
+PREM_AVL_595,PREM_AVL_595,avl,0,ipilimumab & nivolumab
+PREM_AVL_596,PREM_AVL_596,avl,1,ipilimumab & nivolumab
+PREM_AVL_599,PREM_AVL_599,avl,1,ipilimumab & nivolumab
+PREM_AVL_603,PREM_AVL_603,avl,0,ipilimumab & nivolumab
+PREM_AVL_604,PREM_AVL_604,avl,1,ipilimumab & nivolumab
+PREM_AVL_605,PREM_AVL_605,avl,1,ipilimumab & nivolumab
+PREM_AVL_606,PREM_AVL_606,avl,1,ipilimumab & nivolumab
+PREM_AVL_607,PREM_AVL_607,avl,0,ipilimumab & nivolumab
+PREM_IS_001,PREM_IS_001,isala,1,ipilimumab & nivolumab
+PREM_IS_002,PREM_IS_002,isala,1,anti-pd1
+PREM_IS_003,PREM_IS_003,isala,1,ipilimumab & nivolumab
+PREM_IS_004,PREM_IS_004,isala,0,anti-pd1
+PREM_IS_008,PREM_IS_008,isala,1,anti-pd1
+PREM_IS_009,PREM_IS_009,isala,1,anti-pd1
+PREM_IS_015,PREM_IS_015,isala,0,anti-pd1
+PREM_IS_016,PREM_IS_016,isala,1,anti-pd1
+PREM_IS_018,PREM_IS_018,isala,1,anti-pd1
+PREM_IS_019,PREM_IS_019,isala,1,anti-pd1
+PREM_IS_020,PREM_IS_020,isala,0,anti-pd1
+PREM_IS_025,PREM_IS_025,isala,1,ipilimumab & nivolumab
+PREM_IS_035,PREM_IS_035,isala,0,anti-pd1
+PREM_IS_037,PREM_IS_037,isala,1,anti-pd1
+PREM_IS_038,PREM_IS_038,isala,0,ipilimumab & nivolumab
+PREM_IS_039,PREM_IS_039,isala,0,anti-pd1
+PREM_IS_043,PREM_IS_043,isala,1,anti-pd1
+PREM_IS_045,PREM_IS_045,isala,1,ipilimumab & nivolumab
+PREM_IS_047,PREM_IS_047,isala,0,ipilimumab & nivolumab
+PREM_IS_048,PREM_IS_048,isala,0,ipilimumab & nivolumab
+PREM_IS_049,PREM_IS_049,isala,1,ipilimumab & nivolumab
+PREM_IS_050,PREM_IS_050,isala,1,anti-pd1
+PREM_IS_051,PREM_IS_051,isala,1,ipilimumab & nivolumab
+PREM_IS_055,PREM_IS_055,isala,0,ipilimumab & nivolumab
+PREM_IS_057,PREM_IS_057,isala,0,ipilimumab & nivolumab
+PREM_IS_058,PREM_IS_058,isala,0,anti-pd1
+PREM_IS_062,PREM_IS_062,isala,1,anti-pd1
+PREM_IS_063,PREM_IS_063,isala,1,ipilimumab & nivolumab
+PREM_IS_065,PREM_IS_065,isala,0,ipilimumab & nivolumab
+PREM_IS_066,PREM_IS_066,isala,1,ipilimumab & nivolumab
+PREM_IS_068,PREM_IS_068,isala,1,anti-pd1
+PREM_IS_069,PREM_IS_069,isala,0,ipilimumab & nivolumab
+PREM_IS_071,PREM_IS_071,isala,0,anti-pd1
+PREM_IS_073,PREM_IS_073,isala,1,anti-pd1
+PREM_IS_074,PREM_IS_074,isala,1,anti-pd1
+PREM_IS_075,PREM_IS_075,isala,1,ipilimumab & nivolumab
+PREM_IS_079,PREM_IS_079,isala,1,anti-pd1
+PREM_IS_083,PREM_IS_083,isala,0,ipilimumab & nivolumab
+PREM_IS_097,PREM_IS_097,isala,0,anti-pd1
+PREM_IS_099,PREM_IS_099,isala,0,anti-pd1
+PREM_IS_107,PREM_IS_107,isala,1,anti-pd1
+PREM_IS_109,PREM_IS_109,isala,1,anti-pd1
+PREM_IS_115,PREM_IS_115,isala,0,ipilimumab & nivolumab
+PREM_IS_124,PREM_IS_124,isala,0,ipilimumab & nivolumab
+PREM_IS_125,PREM_IS_125,isala,0,anti-pd1
+PREM_IS_126,PREM_IS_126,isala,1,anti-pd1
+PREM_IS_129,PREM_IS_129,isala,1,anti-pd1
+PREM_IS_131,PREM_IS_131,isala,0,anti-pd1
+PREM_IS_132,PREM_IS_132,isala,0,anti-pd1
+PREM_IS_139,PREM_IS_139,isala,0,anti-pd1
+PREM_IS_140,PREM_IS_140,isala,0,ipilimumab & nivolumab
+PREM_IS_141,PREM_IS_141,isala,0,ipilimumab & nivolumab
+PREM_IS_142,PREM_IS_142,isala,0,ipilimumab & nivolumab
+PREM_LU_005,PREM_LU_005,lumc,1,anti-pd1
+PREM_LU_017,PREM_LU_017,lumc,1,anti-pd1
+PREM_LU_043,PREM_LU_043,lumc,1,ipilimumab & nivolumab
+PREM_LU_049,PREM_LU_049,lumc,0,anti-pd1
+PREM_LU_071,PREM_LU_071,lumc,1,anti-pd1
+PREM_LU_073,PREM_LU_073,lumc,0,anti-pd1
+PREM_LU_087,PREM_LU_087,lumc,0,anti-pd1
+PREM_LU_095,PREM_LU_095,lumc,0,anti-pd1
+PREM_LU_101,PREM_LU_101,lumc,0,anti-pd1
+PREM_LU_102,PREM_LU_102,lumc,0,anti-pd1
+PREM_LU_104,PREM_LU_104,lumc,1,ipilimumab & nivolumab
+PREM_LU_111,PREM_LU_111,lumc,0,anti-pd1
+PREM_LU_112,PREM_LU_112,lumc,1,anti-pd1
+PREM_LU_128,PREM_LU_128,lumc,1,anti-pd1
+PREM_LU_137,PREM_LU_137,lumc,0,anti-pd1
+PREM_LU_150,PREM_LU_150,lumc,1,anti-pd1
+PREM_LU_155,PREM_LU_155,lumc,0,anti-pd1
+PREM_LU_156,PREM_LU_156,lumc,0,anti-pd1
+PREM_LU_164,PREM_LU_164,lumc,0,anti-pd1
+PREM_LU_167,PREM_LU_167,lumc,0,ipilimumab & nivolumab
+PREM_LU_180,PREM_LU_180,lumc,0,anti-pd1
+PREM_LU_183,PREM_LU_183,lumc,1,anti-pd1
+PREM_LU_184,PREM_LU_184,lumc,1,anti-pd1
+PREM_LU_186,PREM_LU_186,lumc,1,anti-pd1
+PREM_LU_217,PREM_LU_217,lumc,1,anti-pd1
+PREM_LU_239,PREM_LU_239,lumc,0,ipilimumab & nivolumab
+PREM_LU_245,PREM_LU_245,lumc,1,anti-pd1
+PREM_LU_249,PREM_LU_249,lumc,1,anti-pd1
+PREM_LU_254,PREM_LU_254,lumc,0,anti-pd1
+PREM_LU_255,PREM_LU_255,lumc,0,ipilimumab & nivolumab
+PREM_LU_258,PREM_LU_258,lumc,1,anti-pd1
+PREM_LU_278,PREM_LU_278,lumc,0,anti-pd1
+PREM_LU_285,PREM_LU_285,lumc,1,ipilimumab & nivolumab
+PREM_LU_291,PREM_LU_291,lumc,0,anti-pd1
+PREM_LU_307,PREM_LU_307,lumc,1,anti-pd1
+PREM_LU_337,PREM_LU_337,lumc,0,ipilimumab & nivolumab
+PREM_LU_345,PREM_LU_345,lumc,1,anti-pd1
+PREM_LU_364,PREM_LU_364,lumc,1,anti-pd1
+PREM_LU_368,PREM_LU_368,lumc,0,anti-pd1
+PREM_LU_380,PREM_LU_380,lumc,1,anti-pd1
+PREM_LU_381,PREM_LU_381,lumc,0,ipilimumab & nivolumab
+PREM_LU_388,PREM_LU_388,lumc,0,anti-pd1
+PREM_LU_391,PREM_LU_391,lumc,1,anti-pd1
+PREM_LU_400,PREM_LU_400,lumc,0,ipilimumab & nivolumab
+PREM_LU_406,PREM_LU_406,lumc,0,anti-pd1
+PREM_LU_411,PREM_LU_411,lumc,0,anti-pd1
+PREM_LU_418,PREM_LU_418,lumc,0,ipilimumab & nivolumab
+PREM_LU_427,PREM_LU_427,lumc,1,anti-pd1
+PREM_LU_432,PREM_LU_432,lumc,1,anti-pd1
+PREM_LU_440,PREM_LU_440,lumc,1,anti-pd1
+PREM_LU_448,PREM_LU_448,lumc,0,anti-pd1
+PREM_LU_452,PREM_LU_452,lumc,0,anti-pd1
+PREM_LU_453,PREM_LU_453,lumc,0,anti-pd1
+PREM_LU_455,PREM_LU_455,lumc,0,ipilimumab & nivolumab
+PREM_LU_466,PREM_LU_466,lumc,1,anti-pd1
+PREM_LU_473,PREM_LU_473,lumc,0,anti-pd1
+PREM_LU_474,PREM_LU_474,lumc,0,ipilimumab & nivolumab
+PREM_LU_481,PREM_LU_481,lumc,1,anti-pd1
+PREM_LU_503,PREM_LU_503,lumc,1,anti-pd1
+PREM_LU_521,PREM_LU_521,lumc,1,anti-pd1
+PREM_LU_535,PREM_LU_535,lumc,1,anti-pd1
+PREM_LU_536,PREM_LU_536,lumc,1,anti-pd1
+PREM_LU_543,PREM_LU_543,lumc,1,anti-pd1
+PREM_LU_566,PREM_LU_566,lumc,1,anti-pd1
+PREM_LU_572,PREM_LU_572,lumc,0,anti-pd1
+PREM_LU_574,PREM_LU_574,lumc,0,anti-pd1
+PREM_LU_577,PREM_LU_577,lumc,1,anti-pd1
+PREM_LU_587,PREM_LU_587,lumc,0,anti-pd1
+PREM_LU_594,PREM_LU_594,lumc,1,anti-pd1
+PREM_LU_597,PREM_LU_597,lumc,1,anti-pd1
+PREM_LU_598,PREM_LU_598,lumc,0,anti-pd1
+PREM_LU_609,PREM_LU_609,lumc,0,ipilimumab & nivolumab
+PREM_LU_612,PREM_LU_612,lumc,1,anti-pd1
+PREM_LU_627,PREM_LU_627,lumc,1,anti-pd1
+PREM_LU_634,PREM_LU_634,lumc,0,anti-pd1
+PREM_LU_645,PREM_LU_645,lumc,1,anti-pd1
+PREM_LU_667,PREM_LU_667,lumc,0,anti-pd1
+PREM_LU_671,PREM_LU_671,lumc,1,ipilimumab & nivolumab
+PREM_LU_694,PREM_LU_694,lumc,1,anti-pd1
+PREM_LU_695,PREM_LU_695,lumc,0,ipilimumab & nivolumab
+PREM_LU_711,PREM_LU_711,lumc,1,anti-pd1
+PREM_LU_714,PREM_LU_714,lumc,1,ipilimumab & nivolumab
+PREM_LU_756,PREM_LU_756,lumc,0,anti-pd1
+PREM_LU_769,PREM_LU_769,lumc,1,anti-pd1
+PREM_LU_797,PREM_LU_797,lumc,1,ipilimumab & nivolumab
+PREM_LU_809,PREM_LU_809,lumc,1,ipilimumab & nivolumab
+PREM_LU_811,PREM_LU_811,lumc,0,anti-pd1
+PREM_LU_813,PREM_LU_813,lumc,1,anti-pd1
+PREM_LU_820,PREM_LU_820,lumc,0,ipilimumab & nivolumab
+PREM_LU_836,PREM_LU_836,lumc,1,anti-pd1
+PREM_LU_848,PREM_LU_848,lumc,1,anti-pd1
+MAX_001,MAX_001,maxima,0,anti-pd1
+MAX_012,MAX_012,maxima,0,anti-pd1
+MAX_025,MAX_025,maxima,1,ipilimumab & nivolumab
+MAX_043,MAX_043,maxima,1,anti-pd1
+MAX_052,MAX_052,maxima,1,ipilimumab & nivolumab
+MAX_054,MAX_054,maxima,1,ipilimumab & nivolumab
+MAX_063,MAX_063,maxima,1,anti-pd1
+MAX_071,MAX_071,maxima,0,anti-pd1
+MAX_082,MAX_082,maxima,0,ipilimumab & nivolumab
+MAX_086,MAX_086,maxima,0,anti-pd1
+MAX_089,MAX_089,maxima,1,ipilimumab & nivolumab
+MAX_090,MAX_090,maxima,1,anti-pd1
+MAX_097,MAX_097,maxima,1,anti-pd1
+MAX_109,MAX_109,maxima,0,anti-pd1
+MAX_126,MAX_126,maxima,0,anti-pd1
+MAX_127,MAX_127,maxima,1,anti-pd1
+MAX_134,MAX_134,maxima,1,ipilimumab & nivolumab
+MAX_135,MAX_135,maxima,0,ipilimumab & nivolumab
+MAX_161,MAX_161,maxima,0,anti-pd1
+MAX_164,MAX_164,maxima,0,anti-pd1
+MAX_170,MAX_170,maxima,1,ipilimumab & nivolumab
+MAX_190,MAX_190,maxima,0,anti-pd1
+MAX_191,MAX_191,maxima,1,anti-pd1
+MAX_225,MAX_225,maxima,1,anti-pd1
+MAX_236,MAX_236,maxima,1,anti-pd1
+MAX_244,MAX_244,maxima,0,anti-pd1
+MAX_246,MAX_246,maxima,1,anti-pd1
+MAX_254,MAX_254,maxima,1,anti-pd1
+MAX_260,MAX_260,maxima,0,ipilimumab & nivolumab
+MAX_296,MAX_296,maxima,1,anti-pd1
+MAX_306,MAX_306,maxima,1,anti-pd1
+MAX_311,MAX_311,maxima,1,anti-pd1
+MAX_320,MAX_320,maxima,1,anti-pd1
+MAX_326,MAX_326,maxima,0,anti-pd1
+MAX_330,MAX_330,maxima,0,anti-pd1
+PREM_MS_011,PREM_MS_011,mst,1,anti-pd1
+PREM_MS_020,PREM_MS_020,mst,1,anti-pd1
+PREM_MS_022,PREM_MS_022,mst,1,anti-pd1
+PREM_MS_030,PREM_MS_030,mst,1,ipilimumab & nivolumab
+PREM_MS_031,PREM_MS_031,mst,0,anti-pd1
+PREM_MS_038,PREM_MS_038,mst,1,anti-pd1
+PREM_MS_042,PREM_MS_042,mst,1,anti-pd1
+PREM_MS_046,PREM_MS_046,mst,0,anti-pd1
+PREM_MS_051,PREM_MS_051,mst,0,anti-pd1
+PREM_MS_060,PREM_MS_060,mst,1,anti-pd1
+PREM_MS_062,PREM_MS_062,mst,0,ipilimumab & nivolumab
+PREM_MS_065,PREM_MS_065,mst,1,anti-pd1
+PREM_MS_067,PREM_MS_067,mst,0,ipilimumab & nivolumab
+PREM_MS_073,PREM_MS_073,mst,0,anti-pd1
+PREM_MS_078,PREM_MS_078,mst,1,anti-pd1
+PREM_MS_081,PREM_MS_081,mst,1,ipilimumab & nivolumab
+PREM_MS_083,PREM_MS_083,mst,1,anti-pd1
+PREM_MS_087,PREM_MS_087,mst,0,anti-pd1
+PREM_MS_103,PREM_MS_103,mst,0,anti-pd1
+PREM_MS_104,PREM_MS_104,mst,0,ipilimumab & nivolumab
+PREM_MS_107,PREM_MS_107,mst,0,ipilimumab & nivolumab
+PREM_MS_120,PREM_MS_120,mst,1,anti-pd1
+PREM_MS_125,PREM_MS_125,mst,1,anti-pd1
+PREM_MS_141,PREM_MS_141,mst,0,anti-pd1
+PREM_MS_142,PREM_MS_142,mst,0,ipilimumab & nivolumab
+PREM_MS_143,PREM_MS_143,mst,0,ipilimumab & nivolumab
+PREM_MS_160,PREM_MS_160,mst,1,anti-pd1
+PREM_MS_172,PREM_MS_172,mst,1,anti-pd1
+PREM_MS_176,PREM_MS_176,mst,0,ipilimumab & nivolumab
+PREM_MS_185,PREM_MS_185,mst,1,ipilimumab & nivolumab
+PREM_MS_192,PREM_MS_192,mst,1,anti-pd1
+PREM_MS_195,PREM_MS_195,mst,0,anti-pd1
+PREM_MS_197,PREM_MS_197,mst,1,ipilimumab & nivolumab
+PREM_MS_198,PREM_MS_198,mst,1,ipilimumab & nivolumab
+PREM_MS_199,PREM_MS_199,mst,1,anti-pd1
+PREM_MS_203,PREM_MS_203,mst,0,ipilimumab & nivolumab
+PREM_MS_207,PREM_MS_207,mst,1,anti-pd1
+PREM_MS_223,PREM_MS_223,mst,1,ipilimumab & nivolumab
+PREM_MS_233,PREM_MS_233,mst,0,ipilimumab & nivolumab
+PREM_MS_234,PREM_MS_234,mst,1,anti-pd1
+PREM_MS_235,PREM_MS_235,mst,0,anti-pd1
+PREM_MS_236,PREM_MS_236,mst,0,anti-pd1
+PREM_MS_237,PREM_MS_237,mst,0,anti-pd1
+PREM_MS_247,PREM_MS_247,mst,1,anti-pd1
+PREM_MS_274,PREM_MS_274,mst,0,anti-pd1
+PREM_RA_001,PREM_RA_001,radboudumc,1,anti-pd1
+PREM_RA_002,PREM_RA_002,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_003,PREM_RA_003,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_009,PREM_RA_009,radboudumc,1,anti-pd1
+PREM_RA_011,PREM_RA_011,radboudumc,0,anti-pd1
+PREM_RA_015,PREM_RA_015,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_016,PREM_RA_016,radboudumc,0,anti-pd1
+PREM_RA_019,PREM_RA_019,radboudumc,1,anti-pd1
+PREM_RA_022,PREM_RA_022,radboudumc,0,anti-pd1
+PREM_RA_025,PREM_RA_025,radboudumc,0,anti-pd1
+PREM_RA_033,PREM_RA_033,radboudumc,1,anti-pd1
+PREM_RA_036,PREM_RA_036,radboudumc,1,anti-pd1
+PREM_RA_037,PREM_RA_037,radboudumc,0,anti-pd1
+PREM_RA_038,PREM_RA_038,radboudumc,1,anti-pd1
+PREM_RA_044,PREM_RA_044,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_045,PREM_RA_045,radboudumc,0,anti-pd1
+PREM_RA_046,PREM_RA_046,radboudumc,1,anti-pd1
+PREM_RA_048,PREM_RA_048,radboudumc,1,anti-pd1
+PREM_RA_049,PREM_RA_049,radboudumc,0,anti-pd1
+PREM_RA_050,PREM_RA_050,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_054,PREM_RA_054,radboudumc,1,anti-pd1
+PREM_RA_055,PREM_RA_055,radboudumc,0,anti-pd1
+PREM_RA_056,PREM_RA_056,radboudumc,0,anti-pd1
+PREM_RA_057,PREM_RA_057,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_058,PREM_RA_058,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_059,PREM_RA_059,radboudumc,0,anti-pd1
+PREM_RA_060,PREM_RA_060,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_061,PREM_RA_061,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_062,PREM_RA_062,radboudumc,1,anti-pd1
+PREM_RA_063,PREM_RA_063,radboudumc,0,anti-pd1
+PREM_RA_064,PREM_RA_064,radboudumc,1,anti-pd1
+PREM_RA_066,PREM_RA_066,radboudumc,1,anti-pd1
+PREM_RA_067,PREM_RA_067,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_068,PREM_RA_068,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_071,PREM_RA_071,radboudumc,0,anti-pd1
+PREM_RA_074,PREM_RA_074,radboudumc,1,anti-pd1
+PREM_RA_076,PREM_RA_076,radboudumc,0,anti-pd1
+PREM_RA_077,PREM_RA_077,radboudumc,1,anti-pd1
+PREM_RA_078,PREM_RA_078,radboudumc,0,anti-pd1
+PREM_RA_079,PREM_RA_079,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_081,PREM_RA_081,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_082,PREM_RA_082,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_083,PREM_RA_083,radboudumc,0,anti-pd1
+PREM_RA_084,PREM_RA_084,radboudumc,0,anti-pd1
+PREM_RA_085,PREM_RA_085,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_086,PREM_RA_086,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_087,PREM_RA_087,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_088,PREM_RA_088,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_089,PREM_RA_089,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_090,PREM_RA_090,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_095,PREM_RA_095,radboudumc,0,anti-pd1
+PREM_RA_099,PREM_RA_099,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_102,PREM_RA_102,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_103,PREM_RA_103,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_104,PREM_RA_104,radboudumc,1,anti-pd1
+PREM_RA_105,PREM_RA_105,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_109,PREM_RA_109,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_111,PREM_RA_111,radboudumc,1,anti-pd1
+PREM_RA_112,PREM_RA_112,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_113,PREM_RA_113,radboudumc,1,anti-pd1
+PREM_RA_114,PREM_RA_114,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_115,PREM_RA_115,radboudumc,1,anti-pd1
+PREM_RA_118,PREM_RA_118,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_119,PREM_RA_119,radboudumc,1,anti-pd1
+PREM_RA_121,PREM_RA_121,radboudumc,1,anti-pd1
+PREM_RA_122,PREM_RA_122,radboudumc,0,anti-pd1
+PREM_RA_123,PREM_RA_123,radboudumc,0,anti-pd1
+PREM_RA_124,PREM_RA_124,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_126,PREM_RA_126,radboudumc,0,anti-pd1
+PREM_RA_127,PREM_RA_127,radboudumc,0,anti-pd1
+PREM_RA_134,PREM_RA_134,radboudumc,1,anti-pd1
+PREM_RA_135,PREM_RA_135,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_136,PREM_RA_136,radboudumc,1,anti-pd1
+PREM_RA_139,PREM_RA_139,radboudumc,1,anti-pd1
+PREM_RA_140,PREM_RA_140,radboudumc,1,anti-pd1
+PREM_RA_141,PREM_RA_141,radboudumc,1,anti-pd1
+PREM_RA_142,PREM_RA_142,radboudumc,0,anti-pd1
+PREM_RA_143,PREM_RA_143,radboudumc,1,anti-pd1
+PREM_RA_144,PREM_RA_144,radboudumc,1,anti-pd1
+PREM_RA_145,PREM_RA_145,radboudumc,0,anti-pd1
+PREM_RA_146,PREM_RA_146,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_148,PREM_RA_148,radboudumc,1,anti-pd1
+PREM_RA_149,PREM_RA_149,radboudumc,1,anti-pd1
+PREM_RA_152,PREM_RA_152,radboudumc,1,anti-pd1
+PREM_RA_153,PREM_RA_153,radboudumc,0,anti-pd1
+PREM_RA_154,PREM_RA_154,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_155,PREM_RA_155,radboudumc,1,anti-pd1
+PREM_RA_156,PREM_RA_156,radboudumc,1,anti-pd1
+PREM_RA_157,PREM_RA_157,radboudumc,0,anti-pd1
+PREM_RA_158,PREM_RA_158,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_159,PREM_RA_159,radboudumc,0,anti-pd1
+PREM_RA_160,PREM_RA_160,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_161,PREM_RA_161,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_162,PREM_RA_162,radboudumc,1,anti-pd1
+PREM_RA_163,PREM_RA_163,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_166,PREM_RA_166,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_167,PREM_RA_167,radboudumc,1,anti-pd1
+PREM_RA_168,PREM_RA_168,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_169,PREM_RA_169,radboudumc,0,anti-pd1
+PREM_RA_170,PREM_RA_170,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_172,PREM_RA_172,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_173,PREM_RA_173,radboudumc,0,anti-pd1
+PREM_RA_175,PREM_RA_175,radboudumc,1,anti-pd1
+PREM_RA_181,PREM_RA_181,radboudumc,1,anti-pd1
+PREM_RA_182,PREM_RA_182,radboudumc,1,anti-pd1
+PREM_RA_185,PREM_RA_185,radboudumc,0,anti-pd1
+PREM_RA_190,PREM_RA_190,radboudumc,1,anti-pd1
+PREM_RA_192,PREM_RA_192,radboudumc,0,anti-pd1
+PREM_RA_193,PREM_RA_193,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_196,PREM_RA_196,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_197,PREM_RA_197,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_198,PREM_RA_198,radboudumc,0,anti-pd1
+PREM_RA_203,PREM_RA_203,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_204,PREM_RA_204,radboudumc,0,anti-pd1
+PREM_RA_205,PREM_RA_205,radboudumc,0,anti-pd1
+PREM_RA_206,PREM_RA_206,radboudumc,0,anti-pd1
+PREM_RA_207,PREM_RA_207,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_211,PREM_RA_211,radboudumc,1,anti-pd1
+PREM_RA_212,PREM_RA_212,radboudumc,1,anti-pd1
+PREM_RA_214,PREM_RA_214,radboudumc,0,anti-pd1
+PREM_RA_215,PREM_RA_215,radboudumc,1,anti-pd1
+PREM_RA_221,PREM_RA_221,radboudumc,0,anti-pd1
+PREM_RA_222,PREM_RA_222,radboudumc,1,ipilimumab & nivolumab
+PREM_RA_223,PREM_RA_223,radboudumc,0,anti-pd1
+PREM_RA_224,PREM_RA_224,radboudumc,0,ipilimumab & nivolumab
+PREM_RA_225,PREM_RA_225,radboudumc,0,anti-pd1
+PREM_RA_226,PREM_RA_226,radboudumc,0,anti-pd1
+PREM_RA_228,PREM_RA_228,radboudumc,1,anti-pd1
+PREM_RA_229,PREM_RA_229,radboudumc,0,ipilimumab & nivolumab
+UMCG_033,UMCG_033,umcg,1,anti-pd1
+UMCG_063,UMCG_063,umcg,1,anti-pd1
+UMCG_070,UMCG_070,umcg,1,ipilimumab & nivolumab
+UMCG_071,UMCG_071,umcg,0,anti-pd1
+UMCG_072,UMCG_072,umcg,1,anti-pd1
+UMCG_078,UMCG_078,umcg,0,anti-pd1
+UMCG_104,UMCG_104,umcg,1,anti-pd1
+UMCG_105,UMCG_105,umcg,1,anti-pd1
+UMCG_132,UMCG_132,umcg,1,anti-pd1
+UMCG_137,UMCG_137,umcg,1,anti-pd1
+UMCG_138,UMCG_138,umcg,0,anti-pd1
+UMCG_153,UMCG_153,umcg,1,anti-pd1
+UMCG_156,UMCG_156,umcg,1,anti-pd1
+UMCG_157,UMCG_157,umcg,1,anti-pd1
+UMCG_170,UMCG_170,umcg,1,anti-pd1
+UMCG_179,UMCG_179,umcg,0,ipilimumab & nivolumab
+UMCG_198,UMCG_198,umcg,1,anti-pd1
+UMCG_199,UMCG_199,umcg,1,anti-pd1
+UMCG_204,UMCG_204,umcg,1,anti-pd1
+UMCG_207,UMCG_207,umcg,0,anti-pd1
+UMCG_211,UMCG_211,umcg,1,anti-pd1
+UMCG_213,UMCG_213,umcg,1,anti-pd1
+UMCG_232,UMCG_232,umcg,1,anti-pd1
+UMCG_234,UMCG_234,umcg,0,anti-pd1
+UMCG_245,UMCG_245,umcg,0,anti-pd1
+UMCG_247,UMCG_247,umcg,0,anti-pd1
+UMCG_253,UMCG_253,umcg,0,anti-pd1
+UMCG_265,UMCG_265,umcg,1,anti-pd1
+UMCG_266,UMCG_266,umcg,0,anti-pd1
+UMCG_272,UMCG_272,umcg,0,ipilimumab & nivolumab
+UMCG_279,UMCG_279,umcg,1,anti-pd1
+UMCG_298,UMCG_298,umcg,0,anti-pd1
+UMCG_308,UMCG_308,umcg,0,anti-pd1
+UMCG_319,UMCG_319,umcg,1,anti-pd1
+UMCG_321,UMCG_321,umcg,0,ipilimumab & nivolumab
+UMCG_324,UMCG_324,umcg,0,anti-pd1
+UMCG_332,UMCG_332,umcg,1,anti-pd1
+UMCG_343,UMCG_343,umcg,1,anti-pd1
+UMCG_361,UMCG_361,umcg,0,anti-pd1
+UMCG_363,UMCG_363,umcg,1,ipilimumab & nivolumab
+UMCG_365,UMCG_365,umcg,1,ipilimumab & nivolumab
+UMCG_384,UMCG_384,umcg,0,anti-pd1
+UMCG_395,UMCG_395,umcg,0,ipilimumab & nivolumab
+UMCG_399,UMCG_399,umcg,1,anti-pd1
+UMCG_416,UMCG_416,umcg,1,anti-pd1
+UMCG_423,UMCG_423,umcg,1,anti-pd1
+UMCG_430,UMCG_430,umcg,0,anti-pd1
+UMCG_440,UMCG_440,umcg,1,ipilimumab & nivolumab
+UMCG_466,UMCG_466,umcg,0,anti-pd1
+UMCG_470,UMCG_470,umcg,1,anti-pd1
+UMCG_474,UMCG_474,umcg,0,anti-pd1
+UMCG_477,UMCG_477,umcg,1,anti-pd1
+UMCG_482,UMCG_482,umcg,0,anti-pd1
+UMCG_498,UMCG_498,umcg,1,anti-pd1
+UMCG_503,UMCG_503,umcg,1,anti-pd1
+UMCG_511,UMCG_511,umcg,0,anti-pd1
+UMCG_513,UMCG_513,umcg,1,ipilimumab & nivolumab
+UMCG_521,UMCG_521,umcg,1,anti-pd1
+UMCG_534,UMCG_534,umcg,0,ipilimumab & nivolumab
+UMCG_541,UMCG_541,umcg,1,anti-pd1
+UMCG_542,UMCG_542,umcg,1,anti-pd1
+UMCG_543,UMCG_543,umcg,0,ipilimumab & nivolumab
+UMCG_571,UMCG_571,umcg,0,anti-pd1
+UMCG_576,UMCG_576,umcg,1,anti-pd1
+UMCG_579,UMCG_579,umcg,0,anti-pd1
+UMCG_582,UMCG_582,umcg,0,anti-pd1
+UMCG_584,UMCG_584,umcg,1,anti-pd1
+UMCG_587,UMCG_587,umcg,1,anti-pd1
+UMCG_597,UMCG_597,umcg,0,anti-pd1
+UMCG_605,UMCG_605,umcg,0,anti-pd1
+UMCG_606,UMCG_606,umcg,1,anti-pd1
+UMCG_608,UMCG_608,umcg,0,anti-pd1
+UMCG_609,UMCG_609,umcg,1,ipilimumab & nivolumab
+UMCG_615,UMCG_615,umcg,0,anti-pd1
+UMCG_631,UMCG_631,umcg,0,anti-pd1
+UMCG_636,UMCG_636,umcg,0,anti-pd1
+UMCG_638,UMCG_638,umcg,1,ipilimumab & nivolumab
+UMCG_640,UMCG_640,umcg,0,anti-pd1
+UMCG_643,UMCG_643,umcg,1,anti-pd1
+UMCG_653,UMCG_653,umcg,1,anti-pd1
+UMCG_669,UMCG_669,umcg,1,anti-pd1
+UMCG_675,UMCG_675,umcg,0,anti-pd1
+UMCG_679,UMCG_679,umcg,1,anti-pd1
+UMCG_681,UMCG_681,umcg,1,ipilimumab & nivolumab
+UMCG_706,UMCG_706,umcg,0,anti-pd1
+UMCG_710,UMCG_710,umcg,0,anti-pd1
+UMCG_726,UMCG_726,umcg,1,ipilimumab & nivolumab
+UMCG_730,UMCG_730,umcg,0,anti-pd1
+UMCG_738,UMCG_738,umcg,1,anti-pd1
+IM_001,IM_001,umcu,1,anti-pd1
+IM_018,IM_018,umcu,0,anti-pd1
+IM_020,IM_020,umcu,0,anti-pd1
+IM_059,IM_059,umcu,1,anti-pd1
+IM_062,IM_062,umcu,0,ipilimumab & nivolumab
+IM_078,IM_078,umcu,1,ipilimumab & nivolumab
+IM_102,IM_102,umcu,1,ipilimumab & nivolumab
+IM_108,IM_108,umcu,0,anti-pd1
+IM_161,IM_161,umcu,0,anti-pd1
+IM_188,IM_188,umcu,1,anti-pd1
+IM_192,IM_192,umcu,0,anti-pd1
+IM_196,IM_196,umcu,0,ipilimumab & nivolumab
+IM_203,IM_203,umcu,1,anti-pd1
+IM_205,IM_205,umcu,0,ipilimumab & nivolumab
+IM_206,IM_206,umcu,0,ipilimumab & nivolumab
+IM_216,IM_216,umcu,0,ipilimumab & nivolumab
+IM_243,IM_243,umcu,0,ipilimumab & nivolumab
+IM_248,IM_248,umcu,1,ipilimumab & nivolumab
+IM_016,IM_016,umcu,1,anti-pd1
+M_010,M_010,umcu,0,anti-pd1
+M_017,M_017,umcu,1,anti-pd1
+M_029,M_029,umcu,1,anti-pd1
+PREM_UMCU_001,PREM_UMCU_001,umcu,1,ipilimumab & nivolumab
+PREM_UMCU_008,PREM_UMCU_008,umcu,1,anti-pd1
+UNI_009,UNI_009,umcu,1,anti-pd1
+UNI_019,UNI_019,umcu,0,anti-pd1
+UNI_029,UNI_029,umcu,0,anti-pd1
+UNI_059,UNI_059,umcu,0,ipilimumab & nivolumab
+UNI_065,UNI_065,umcu,0,anti-pd1
+UNI_084,UNI_084,umcu,1,ipilimumab & nivolumab
+UNI_113,UNI_113,umcu,0,ipilimumab & nivolumab
+UNI_140,UNI_140,umcu,1,anti-pd1
+UNI_157,UNI_157,umcu,0,ipilimumab & nivolumab
+UNI_165,UNI_165,umcu,1,ipilimumab & nivolumab
+UNI_173,UNI_173,umcu,1,anti-pd1
+UNI_177,UNI_177,umcu,0,ipilimumab & nivolumab
+UNI_180,UNI_180,umcu,0,anti-pd1
+UNI_185,UNI_185,umcu,1,ipilimumab & nivolumab
+PREM_ZU_003,PREM_ZU_003,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_004,PREM_ZU_004,zuyderland,0,anti-pd1
+PREM_ZU_005,PREM_ZU_005,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_007,PREM_ZU_007,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_008,PREM_ZU_008,zuyderland,1,anti-pd1
+PREM_ZU_011,PREM_ZU_011,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_014,PREM_ZU_014,zuyderland,1,anti-pd1
+PREM_ZU_015,PREM_ZU_015,zuyderland,0,anti-pd1
+PREM_ZU_016,PREM_ZU_016,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_017,PREM_ZU_017,zuyderland,1,anti-pd1
+PREM_ZU_019,PREM_ZU_019,zuyderland,0,anti-pd1
+PREM_ZU_020,PREM_ZU_020,zuyderland,0,anti-pd1
+PREM_ZU_021,PREM_ZU_021,zuyderland,1,anti-pd1
+PREM_ZU_024,PREM_ZU_024,zuyderland,0,anti-pd1
+PREM_ZU_028,PREM_ZU_028,zuyderland,1,anti-pd1
+PREM_ZU_032,PREM_ZU_032,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_034,PREM_ZU_034,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_035,PREM_ZU_035,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_037,PREM_ZU_037,zuyderland,1,ipilimumab & nivolumab
+PREM_ZU_038,PREM_ZU_038,zuyderland,0,ipilimumab & nivolumab
+PREM_ZU_039,PREM_ZU_039,zuyderland,0,anti-pd1

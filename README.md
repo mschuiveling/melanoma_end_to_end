@@ -6,7 +6,7 @@ This repository contains code and data for analyzing histopathology images to pr
 
 ### Data (`data/`)
 
-The `data/` directory contains processed datasets for primary and metastasis tumors, organized by dataset type and feature extractor.
+The `data/` directory contains processed data from pre-treatment metastatic samples, organized by feature extractor.
 
 - `metastasis_20x_tumor_only/`
   - `uni2/` (best performing feature extractor): Subdirectory for UNI v2 features.
@@ -16,14 +16,8 @@ The `data/` directory contains processed datasets for primary and metastasis tum
         - `slide_manifest.csv`: Metadata for slides in the fold, including slide IDs, labels, and paths.
         - `predictions.parquet`: Model predictions for test slides, with columns: slide, y_true, y_pred0, y_pred1.
         - `mil_params.json`: Model hyperparameters and training configuration.
-    - `features_only_tumor/`: Extracted features from tumor regions.
-      - `.pt` files: PyTorch tensors of features per patient/slide.
-      - `.index.npz` files: Indices and coordinates for feature bags.
     - `annotations.csv`: Processed annotations with patient IDs, therapy types, ORR labels.
 
-- `primary_20x_tumor_only/`
-  - `uni1/` (best performing feature extractor): Subdirectory for UNI v1 features.
-    - Similar structure to metastasis, for primary tumor analysis.
 
 ### Scripts (`scripts/`)
 
@@ -57,8 +51,10 @@ pip install pandas numpy scikit-learn matplotlib seaborn torch statsmodels jupyt
 
 ## Usage
 
+1. **Analysis**:
+   - Run `02_calibration_AUC_metastasis.ipynb` for performance metrics and plots.
+
+## To use the code to run experiments
+
 1. **Model Training/Evaluation**:
    - Use `01_nested_cross_validation.py` for training models with nested CV.
-
-2. **Analysis**:
-   - Run `02_calibration_AUC_primary.ipynb` or `02_calibration_AUC_metastasis.ipynb` for performance metrics and plots.
